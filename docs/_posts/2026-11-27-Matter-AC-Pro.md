@@ -14,42 +14,34 @@ typora-root-url: ../
 ### 1.1 功能演示
 
 <div style="display: flex; justify-content: center; gap: 28px; margin-bottom: 16px;">
-  <div style="width: 28%; text-align: center;">
-    <div style="width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; background: #fff; overflow: hidden;">
-      <img src="/assets/4957fb6c47af4602c6b760a088efd437.jpg" alt="截图1" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;" />
-    </div>
-    <div style="width: 100%; text-align: center; margin-top: 8px;">安装效果</div>
-  </div>
-  <div style="width: 28%; text-align: center;">
+  <div style="width: 48%; text-align: center;">
     <div style="width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; background: #fff; overflow: hidden;">
       <img src="/assets/048e32b310172d8dcc3c3512650ffbf6.jpg" alt="截图2" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;" />
     </div>
     <div style="width: 100%; text-align: center; margin-top: 8px;">主界面</div>
   </div>
-  <div style="width: 28%; text-align: center;">
+  <div style="width: 48%; text-align: center;">
     <div style="width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; background: #fff; overflow: hidden;">
       <img src="/assets/0a1303b41fe370a5f24496413a390933.jpg" alt="截图3" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;" />
     </div>
-    <div style="width: 100%; text-align: center; margin-top: 8px;">设置界面(iOS27显示风速、摆动)</div>
+    <div style="width: 100%; text-align: center; margin-top: 8px;">设置界面(iOS27+显示风速、摆动)</div>
   </div>
 </div>
 
-
-<div style="display: flex; flex-wrap: nowrap; justify-content: center; gap: 16px; overflow-x: auto; margin-bottom: 16px;">
-  <video width="240" height="320" controls style="display: block; flex: 0 0 auto;">
-    <source src="https://homekit.oss-cn-beijing.aliyuncs.com/950d211ae4f89d24f43c4f9e7a0d5a98.mp4#t=0.001" type="video/mp4">
-  </video>
-  <video width="240" height="320" controls style="display: block; flex: 0 0 auto;">
-    <source src="https://homekit.oss-cn-beijing.aliyuncs.com/c9e28578e28270895f62d71d1ef819fa.mp4#t=0.001" type="video/mp4">
-  </video>
+<div style="display: flex; justify-content: center; gap: 28px; margin-bottom: 16px;">
+  <div style="width: 48%; text-align: center;">
+    <div style="width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; background: #fff; overflow: hidden;">
+      <img src="/assets/fbcd02c05e45906b7d21e912e822bfec.png" alt="截图2" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;" />
+    </div>
+    <div style="width: 100%; text-align: center; margin-top: 8px;">正面</div>
+  </div>
+  <div style="width: 48%; text-align: center;">
+    <div style="width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; background: #fff; overflow: hidden;">
+      <img src="/assets/cacff657312a492dfd7fe5b08babccfd.png" alt="截图3" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;" />
+    </div>
+    <div style="width: 100%; text-align: center; margin-top: 8px;">反面</div>
+  </div>
 </div>
-
-
-### 1.2 确认配件齐全
-
-| [<img src="/assets/4d280e7cb3f7bb431095b52bcb3a1c2.jpg" width="300"/>](/assets/4d280e7cb3f7bb431095b52bcb3a1c2.jpg)|
-| :------------: | 
-|          配件全家福    |
 
 ## 2. 添加到苹果家庭
 
@@ -82,7 +74,7 @@ typora-root-url: ../
   <source src="https://homekit.oss-cn-beijing.aliyuncs.com/7843f57125a915071d1bdefbf0f10ba2.mp4#t=0.001" type="video/mp4">
 </video>
 
-### 3.3 学习按键方式
+### 3.3 学习按键方式(空调)
 
 如果以上两种方式均不可以，还可以采用学习方式，这种方式不区分空调型号。
 
@@ -90,9 +82,15 @@ typora-root-url: ../
   <source src="https://homekit.oss-cn-beijing.aliyuncs.com/0ebe5980265e75709ec0626dceff8ff6.mp4#t=0.001" type="video/mp4">
 </video>
 
-## 4. 更多设置
+## 4. 学习电视、风扇等其他设备
 
-### 4.1 除湿、吹风模式
+<video width="240" height="320" controls style="display: block; margin: 0 auto 16px;">
+  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/6cf87a0c91656c1fba0835a9b2594394.mp4#t=0.001" type="video/mp4">
+</video>
+
+## 5. 更多设置
+
+### 5.1 除湿、吹风模式
 
 复制序列号在Safari打开，可以修改制热功能，将其映射为除湿、吹风等模式。
 
@@ -118,17 +116,17 @@ typora-root-url: ../
 </div>
 
 
-### 4.2 语音控制
+### 5.2 语音控制
 
 语言习惯的不同，Siri可以很好处理**Siri，关闭空调**关闭指令，我们常说的**Siri，打开空调**并不好使，通过测试说成**Siri，将空调设置为制冷**。使用一段时间后，Siri就会正常处理**打开空调**。
 
-### 4.3 隐藏家庭摘要温度显示
+### 5.3 隐藏家庭摘要温度显示
 
 <video width="240" height="320" controls style="display: block; margin: 0 auto 16px;">
   <source src="https://homekit.oss-cn-beijing.aliyuncs.com/WeChat_20250804112338.mp4#t=0.001" type="video/mp4">
 </video>
 
-### 4.4 功能表
+### 5.4 空调功能表
 
 | 中文 | 英文 | 繁中 | 日语 | 韩语 | 越南语 |
 | --- | --- | --- | --- | --- | --- |
@@ -140,9 +138,9 @@ typora-root-url: ../
 | 风扇速度 | Fan Speed | 風扇速度 | ファンの速さ | 환풍기 속도 | Tốc độ quạt |
 
 
-## 5. 常见问题
+## 6. 常见问题
 
-### 5.1 温度明显过高 (比如显示72度)
+### 6.1 温度明显过高 (比如显示72度)
 
 <div style="display: flex; justify-content: center; gap: 36px; margin-bottom: 16px;">
   <div style="width: 28%; text-align: center;">
@@ -161,13 +159,13 @@ typora-root-url: ../
 
 <a id="faq-config-page"></a>
 
-### 5.2 配置网页打开
+### 6.2 配置网页打开
 
 如果复制序列号在Safari中打不开，白屏或者进入到了百度、Google搜索界面，可以粘贴后在地址前面添加一个`http://`，不过一般不需要。非常小概率打不开的情况下，可以通过路由器找到ESP开头设备的IP地址填写到Safari地址栏进行打开。
 
 <a id="faq-brand-selection"></a>
 
-### 5.3 品牌选择
+### 6.3 品牌选择
 
 | 品牌/型号 | 选择品牌 | 备注 |
 | --- | --- | --- |
@@ -176,7 +174,7 @@ typora-root-url: ../
 | 林内 Rinnai| 美的（Midea） | 可以用一键识别，因为代工可能性大 |
 
 
-### 5.4 空调无反应
+### 6.4 空调无反应
 
 空调伴侣是遥控器原理，三颗白色LED这面对准空调，并且中间不要有遮挡。
 
@@ -186,7 +184,7 @@ typora-root-url: ../
 
 <a id="faq-add-accessory-failed"></a>
 
-### 5.5 无法添加配件
+### 6.5 无法添加配件
 
 | [<img src="/assets/16c2e0bf02d85de8388abbb3ff7f6541.png" width="200"/>](/assets/16c2e0bf02d85de8388abbb3ff7f6541.png)|
 | :------------: | 
@@ -199,7 +197,7 @@ typora-root-url: ../
 3. 如果多次添加失败，可以参考[恢复出厂](#6-恢复出厂)，恢复后重新扫码添加。
 4. Matter 配件常见问题可参考：[Matter 配件常见问题][2]。
 
-### 5.6 未响应
+### 6.6 未响应
 
 | [<img src="/assets/7156f8c52d0403191b0aaa1b4064293a.jpg" width="200"/>](/assets/7156f8c52d0403191b0aaa1b4064293a.jpg)|
 | :------------: | 
@@ -207,7 +205,7 @@ typora-root-url: ../
 
 解决方案：将HomePod切到2.4G WiFi，如果出现感叹号，重启路由器即可，Matter 配件常见问题可参考：[Matter 配件常见问题][2]。
 
-### 5.7 不支持
+### 6.7 不支持
 
 | [<img src="/assets/ca261b5322a3c63c8aca27f6e4d97ec2.png" width="300"/>](/assets/fbd69b59263f4edc449c677892b19610.jpg)|
 | :------------: | 
@@ -217,7 +215,7 @@ typora-root-url: ../
 
 <a id="faq-led-blink"></a>
 
-### 5.8 指示灯闪烁不规律
+### 6.8 指示灯闪烁不规律
 
 <div style="display: flex; flex-wrap: nowrap; justify-content: center; gap: 16px; overflow-x: auto; margin-bottom: 16px;">
   <figure style="margin: 0; text-align: center; flex: 0 0 auto;">
@@ -236,13 +234,10 @@ typora-root-url: ../
 
 解决方案：一般是供电不足，需要更换充电头，插座自带USB口、5V1A充电头容易出现供电不足。
 
-## 6. 恢复出厂
+## 7. 恢复出厂
 
 设备上的按钮`长按10秒钟`后松手，指示灯开始慢闪，即恢复出厂成功。
 
-<video width="240" height="320" controls style="display: block; margin: 0 auto 16px;">
-  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/30121b222bbf4fb2bc12e7ad36a381a5.mp4#t=0.001" type="video/mp4">
-</video>
 
 [1]: /a/2025/07/08/HomeKit-AC-List.html
 [2]: /a/2025/12/08/Matter-FAE.html
