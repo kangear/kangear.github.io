@@ -116,7 +116,7 @@ typora-root-url: ../
 </div>
 
 
-### 5.2 语音控制
+### 5.2 空调语音控制
 
 语言习惯的不同，Siri可以很好处理**Siri，关闭空调**关闭指令，我们常说的**Siri，打开空调**并不好使，通过测试说成**Siri，将空调设置为制冷**。使用一段时间后，Siri就会正常处理**打开空调**。
 
@@ -165,24 +165,13 @@ typora-root-url: ../
 
 <a id="faq-brand-selection"></a>
 
-### 6.3 品牌选择
+### 6.3 空调品牌选择
 
 | 品牌/型号 | 选择品牌 | 备注 |
 | --- | --- | --- |
 | 香港 General | 富士通 | - |
 | 台湾三洋（Sanlux），型号以 RCH 开头 | 海信 | - |
 | 林内 Rinnai| 美的（Midea） | 可以用一键识别，因为代工可能性大 |
-
-
-### 6.4 空调无反应
-
-空调伴侣是遥控器原理，三颗白色LED这面对准空调，并且中间不要有遮挡。
-
-| [<img src="/assets/fbd69b59263f4edc449c677892b19610.jpg" width="300"/>](/assets/fbd69b59263f4edc449c677892b19610.jpg)|
-| :------------: | 
-|          三颗白色LED这面对准空调    |
-
-<a id="faq-add-accessory-failed"></a>
 
 ### 6.5 无法添加配件
 
@@ -217,22 +206,7 @@ typora-root-url: ../
 
 ### 6.8 指示灯闪烁不规律
 
-<div style="display: flex; flex-wrap: nowrap; justify-content: center; gap: 16px; overflow-x: auto; margin-bottom: 16px;">
-  <figure style="margin: 0; text-align: center; flex: 0 0 auto;">
-    <video width="240" height="320" controls style="display: block;">
-      <source src="https://homekit.oss-cn-beijing.aliyuncs.com/e695abe67d3894c45243b210732e3de5.mp4#t=0.001" type="video/mp4">
-    </video>
-    <figcaption style="margin-top: 8px;">正常闪烁</figcaption>
-  </figure>
-  <figure style="margin: 0; text-align: center; flex: 0 0 auto;">
-    <video width="240" height="320" controls style="display: block;">
-      <source src="https://homekit.oss-cn-beijing.aliyuncs.com/701ce06032c145eb5edb8ab742aa1b19.mp4#t=0.001" type="video/mp4">
-    </video>
-    <figcaption style="margin-top: 8px;">异常闪烁</figcaption>
-  </figure>
-</div>
-
-解决方案：一般是供电不足，需要更换充电头，插座自带USB口、5V1A充电头容易出现供电不足。
+一般是供电不足，需要更换充电头，插座自带USB口、5V1A充电头容易出现供电不足。
 
 ## 7. 恢复出厂
 
