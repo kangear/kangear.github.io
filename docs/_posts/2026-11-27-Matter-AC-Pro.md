@@ -173,6 +173,8 @@ typora-root-url: ../
 | 台湾三洋（Sanlux），型号以 RCH 开头 | 海信 | - |
 | 林内 Rinnai| 美的（Midea） | 可以用一键识别，因为代工可能性大 |
 
+<a id="faq-add-accessory-failed"></a>
+
 ### 6.5 无法添加配件
 
 | [<img src="/assets/16c2e0bf02d85de8388abbb3ff7f6541.png" width="200"/>](/assets/16c2e0bf02d85de8388abbb3ff7f6541.png)|
