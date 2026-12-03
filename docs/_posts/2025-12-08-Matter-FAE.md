@@ -25,7 +25,7 @@ Matter 里一般有三个角色：控制器、中枢、配件。为了说得明�
 | :---: | --- | --- | --- |
 | 1 | **Unable to Add Accessory**<br>Connect to a 2.4 GHz Wi-Fi network and try again. | **无法添加配件**<br>接入 2.4GHz 无线局域网并重试。 | iPhone 临时连接 2.4G WiFi 后再次尝试配置。 |
 | 2 | **Unable to Add Accessory**<br>Pairing Failed | **无法添加配件**<br>Pairing Failed | 配置时配件重启会提醒这个，可以重新尝试，或者更换新的电源供电。 |
-| 3 | **Unable to Add Accessory**<br>An unknown error occurred. | - | 可以重启 HomePod 和 iPhone 后尝试。 |
+| 3 | **Unable to Add Accessory**<br>An unknown error occurred. | 发生未知错误。 | 可以重启 HomePod 和 iPhone 后尝试。 |
 | 4 | **Unable to Add Accessory**<br>Accessory is not reachable. | **无法添加配件**<br>配件不可连接。 | 确保 HomePod 状态正常，未出现异常。 |
 | 5 | **Unable to Add Accessory**<br>Failed with OSStatus code -6700 (kUnknownErr) | **无法添加配件**<br>Failed with OSStatus code -6700 (kUnknownErr) | 再次尝试添加。 |
 | 6 |  **Unable to Add Accessory**<br>Operation timed out. | **无法添加配件**<br>操作超时 | 一般是 HomePod 未响应导致，可以重启试下或者将HomePod切到2.4G WiFi下再试 |
