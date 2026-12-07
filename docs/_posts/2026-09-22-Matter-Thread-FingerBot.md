@@ -74,6 +74,8 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 ## 6. 滑道底座（可选配件）
 
+该配件包需要单独购买。
+
 | [<img src="/assets/ccf4108084074f5dab6f8f099a6e22f2.jpg" width="400"/>](/assets/ccf4108084074f5dab6f8f099a6e22f2.jpg)|
 | :------------: | 
 |         配件包    |
