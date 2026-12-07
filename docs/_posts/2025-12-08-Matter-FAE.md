@@ -32,6 +32,7 @@ Matter 里一般有三个角色：控制器、中枢、配件。为了说得明�
 | 7 | - | **无法接入网络**<br>确保网络可覆盖配件，还原配件后再重新尝试添加到家中。 | 可以重启 HomePod 和 iPhone 后尝试。 |
 | 8 | **Thread Border Router Required**<br>To pair this accessory, your home network must include a Thread Border Router. | **要求 Thread 边界路由器**<br>若要配对此配件，家庭网络必须包含 Thread 边界路由器。 | 需要HomePod2代或者 HomePod mini，如果有还提示需要将中枢调整到HomePod mini再次尝试配置 |
 | 9 | **Accessory Not Found**<br>You may need to restart your accessory before you can add it to your home. | - | 重启配件或者 iPhone。 |
+| 10 | - | **配件已加入另一个家**<br>你可能需要先还原配件才能将其添加到你的家。若要了解更多信息，请参阅生产企业手册。 | iPhone上删除旧设备，再次添加 |
 
 ## 3. 截图
 
