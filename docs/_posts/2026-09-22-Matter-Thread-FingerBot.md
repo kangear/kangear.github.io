@@ -20,13 +20,11 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 ## 3. 添加到Apple Home
 
-长按按键10秒松手，设备会进入配网状态，指示灯闪烁。
+插上充电线，长按按键10秒松手，设备会进入配网状态，指示灯闪烁。
 
 <video width="240" height="320" controls style="display: block; margin: 0 auto 16px;">
-  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/a29276ecde96ab7ec5ce92dfba5373eb.mp4#t=0.001" type="video/mp4">
+  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/951de3ac9b1a6cbd217d30f8b9348bed.mp4#t=0.001" type="video/mp4">
 </video>
-
-注意：如果以上方法无法进入让指示灯闪烁，可以插着充电线状态长按10秒，按够之后可以拔掉充电线。
 
 ## 4. 充电
 
