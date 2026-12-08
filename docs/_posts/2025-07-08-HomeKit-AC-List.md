@@ -92,6 +92,8 @@ typora-root-url: ../
 | 79 | 三菱电机(MSXY-FN18VE)  | - | ?   | YES |  |
 | 80 | 大金(Daikin)   | BRC4C156 | NO   | YES |  |
 | 81 | 大金(Daikin)   | ARC466A41 | ?   | YES(DAIKIN216) |  |
+| 82 | 三菱电机   | KH25A 626C | ?   | ? |  |
+
 
 ## A库支持表
 
