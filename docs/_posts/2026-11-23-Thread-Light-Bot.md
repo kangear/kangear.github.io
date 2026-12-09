@@ -40,7 +40,7 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 ## 5. 豆型开关安装说明
 
-<video width="240" height="320" controls style="display: block; margin: 0 auto 16px;>
+<video width="240" height="320" controls style="display: block; margin: 0 auto 16px;">
   <source src="https://homekit.oss-cn-beijing.aliyuncs.com/3abb56426a3631072e1f5b65882632f3.mp4#t=0.001" type="video/mp4">
 </video>
 
