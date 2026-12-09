@@ -13,13 +13,14 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 ## 2. 功能演示
 
-<video width="240" height="320" controls>
-  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/bf3f1ee681b967f6aacfdf4fcecee39d.mp4#t=0.001" type="video/mp4">
-</video>
-
-<video width="240" height="320" controls>
-  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/8022e8669bef343b33a2359bdc2bf63a.mp4#t=0.001" type="video/mp4">
-</video>
+<div style="display: flex; flex-wrap: nowrap; justify-content: center; gap: 16px; overflow-x: auto; margin-bottom: 16px;">
+  <video width="240" height="320" controls style="display: block; flex: 0 0 auto;">
+    <source src="https://homekit.oss-cn-beijing.aliyuncs.com/bf3f1ee681b967f6aacfdf4fcecee39d.mp4#t=0.001" type="video/mp4">
+  </video>
+  <video width="240" height="320" controls style="display: block; flex: 0 0 auto;">
+    <source src="https://homekit.oss-cn-beijing.aliyuncs.com/8022e8669bef343b33a2359bdc2bf63a.mp4#t=0.001" type="video/mp4">
+  </video>
+</div>
 
 ## 3. 中枢要求
 
@@ -39,7 +40,7 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 ## 5. 豆型开关安装说明
 
-<video width="240" height="320" controls>
+<video width="240" height="320" controls style="display: block; margin: 0 auto 16px;>
   <source src="https://homekit.oss-cn-beijing.aliyuncs.com/3abb56426a3631072e1f5b65882632f3.mp4#t=0.001" type="video/mp4">
 </video>
 
