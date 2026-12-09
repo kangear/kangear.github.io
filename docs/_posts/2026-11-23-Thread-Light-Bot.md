@@ -11,14 +11,23 @@ typora-root-url: ../
 
 Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa、Aqara、HomeAssistant、Samsung SmartThings等。支持语音控制、远程操作、自动化场景和定时任务等功能。只需扫描Matter二维码一键添加，即可在多个平台享受无缝的智能家居体验。语音控制上可以直接喊Siri就可以开关灯。
 
-## 2. 中枢要求
+## 2. 功能演示
+
+<video width="240" height="320" controls>
+  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/bf3f1ee681b967f6aacfdf4fcecee39d.mp4#t=0.001" type="video/mp4">
+</video>
+
+<video width="240" height="320" controls>
+  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/8022e8669bef343b33a2359bdc2bf63a.mp4#t=0.001" type="video/mp4">
+</video>
+
+## 3. 中枢要求
 
 | [<img src="/assets/95ee4ca45262f6454aec6c2979d5e486.png" width="500"/>](/assets/95ee4ca45262f6454aec6c2979d5e486.png)|
 | :------------: | 
 |         支持Thread的中枢（不完全统计）    |
 
-
-## 3. 添加到Apple Home
+## 4. 添加到Apple Home
 
 长按按键10秒松手，设备会进入配网状态，指示灯闪烁。
 
@@ -28,10 +37,11 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 注意：如果以上方法无法进入让指示灯闪烁，可以插着充电线状态长按10秒，按够之后可以拔掉充电线。
 
-## 4. 充电
+## 5. 豆型开关安装说明
 
-充电过程中指示灯呼吸状态，充满之后指示灯长亮。
-
+<video width="240" height="320" controls>
+  <source src="https://homekit.oss-cn-beijing.aliyuncs.com/3abb56426a3631072e1f5b65882632f3.mp4#t=0.001" type="video/mp4">
+</video>
 
 ## 6. 常见问题
 
