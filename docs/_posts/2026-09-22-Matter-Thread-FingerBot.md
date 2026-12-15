@@ -70,7 +70,7 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 | Light Mode (No Touch)  | 开关模式，同时禁用设备上自带触摸，可以减少误动作 | 
 | Elevator Mode (NoTouch) | 电梯模式，同时禁用设备上自带触摸，可以减少误动作 |
 
-## 6. 滑道底座（可选配件）
+## 6. 滑道底座卡扣（可选配件）
 
 该配件包需要单独购买。
 
@@ -80,10 +80,10 @@ Thread版本无需WiFi，支持接入Apple HomeKit、Google Home、Amazon Alexa�
 
 | 模式 | 解释 |
 | --- | --- |
-| A | 粘贴在机器人底部 |
-| B | 粘贴在按钮旁边 |
+| A | 底座，粘贴在机器人底部 |
+| B | 底座，粘贴在按钮旁边 |
 | C  | 超长打击锤 | 
-| D | 中长打击锤 |
+| D | 中长打击锤（默认） |
 | E | 超短打击锤 |
 
 <video width="240" height="320" controls style="display: block; margin: 0 auto 16px;">
