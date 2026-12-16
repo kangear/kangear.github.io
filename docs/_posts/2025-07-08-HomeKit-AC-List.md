@@ -93,6 +93,7 @@ typora-root-url: ../
 | 80 | 大金(Daikin)   | BRC4C156 | NO   | YES |  |
 | 81 | 大金(Daikin)   | ARC466A41 | ?   | YES(DAIKIN216) |  |
 | 82 | 三菱电机   | KH25A 626C | ?   | ? |  |
+| 83 | 松下CS-PC9DKH   |  | YES(需要补发开机指令)  | YES(需要补发开机指令) |  |
 
 
 ## A库支持表
